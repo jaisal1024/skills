@@ -1,0 +1,4 @@
+interface:
+  display_name: "Merge"
+  short_description: "Shepherd a PR or stack through review until it lands"
+  default_prompt: "Use $merge to shepherd this branch's pull request through review. I'll merge it."
