@@ -9,6 +9,7 @@ My agent skills that I hold near and dear to my heart.
 | [exploratory-qa](skills/exploratory-qa/SKILL.md) | Explore app flows and visual states, capture evidence, and report defects and coverage. | Ready. |
 | [setup-exploratory-qa](skills/setup-exploratory-qa/SKILL.md) | Write project-specific QA scripts and a user-confirmed feature map for exploratory-qa. | Ready. |
 | [address-feedback](skills/address-feedback/SKILL.md) | Investigate and fix actionable PR or merge-request feedback. | Ready. |
+| [merge](skills/merge/SKILL.md) | Shepherd a PR or stack through review, feedback, and CI; you merge, or the agent merges after approval in auto mode. | Ready. |
 | [durable-comments](skills/durable-comments/SKILL.md) | Write source comments that keep reasons and constraints, not narration; optional Claude Code hook caps comment length. | Ready. |
 | [mutation-check](skills/mutation-check/SKILL.md) | Break each behavior of a change on purpose and prove the tests notice, at any test layer. | Ready. |
 | [review-style](skills/review-style/SKILL.md) | Review a PR with my rules and voice by code area, then stage approved comments as a pending GitHub review. | Ready. |
