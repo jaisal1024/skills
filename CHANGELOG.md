@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/jaisal1024/skills/compare/v1.7.0...v1.8.0) (2027-01-01)
+
+
+### Features
+
+* **merge:** add merge skill ([#20](https://github.com/jaisal1024/skills/issues/20)) ([31d0d6f](https://github.com/jaisal1024/skills/commit/31d0d6f445fdfea9e519070ff5d77805e6bee6f8))
+
 ## [1.7.0](https://github.com/jaisal1024/skills/compare/v1.6.0...v1.7.0) (2026-11-14)
 
 
